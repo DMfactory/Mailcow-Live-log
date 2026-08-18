@@ -16,8 +16,6 @@ Nessuna dipendenza da Docker, syslog o accesso SSH al server: basta una API key 
 
 | File | Descrizione |
 |---|---|
-| `mailcow_live_logs.py` | Script CLI Python, output stile `tail -f` colorato |
-| `mailcow_live_logs.php` | Stesso script in PHP, per chi non ha/vuole Python |
 | `mailcow_live_logs_web.php` | Dashboard web (backend + frontend in un unico file), con filtri, pausa, autoscroll |
 
 ## 🔑 Requisiti
