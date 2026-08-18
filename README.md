@@ -28,24 +28,6 @@ Nessuna dipendenza da Docker, syslog o accesso SSH al server: basta una API key 
 
 ## 🚀 Uso rapido
 
-### CLI (Python)
-
-```bash
-pip install requests
-export MAILCOW_URL="https://tuomail.dominio.it"
-export MAILCOW_API_KEY="xxxxxxxxxxxxxxxx"
-python3 mailcow_live_logs.py
-```
-
-### CLI (PHP)
-
-```bash
-export MAILCOW_URL="https://tuomail.dominio.it"
-export MAILCOW_API_KEY="xxxxxxxxxxxxxxxx"
-php mailcow_live_logs.php
-```
-
-Entrambi supportano parametri opzionali: `--services`, `--interval`, `--count`.
 
 ### Dashboard web
 
