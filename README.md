@@ -1,6 +1,6 @@
 # Mailcow Live Logs
 
-Monitor "live" per i log di [Mailcow](https://mailcow.email) tramite la sua API ufficiale — via terminale (Python o PHP) o come pagina web con dashboard in stile console.
+Monitor "live" per i log di [Mailcow](https://mailcow.email) tramite la sua API ufficiale con pagina web con dashboard in stile console.
 
 Nessuna dipendenza da Docker, syslog o accesso SSH al server: basta una API key di Mailcow.
 
